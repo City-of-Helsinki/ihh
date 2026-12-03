@@ -25,8 +25,14 @@ Make sure all dependencies have been installed before moving on:
 - [WordPress](https://wordpress.org/) >= 4.7
 - [PHP](https://secure.php.net/manual/en/install.php) >= 7.1.3 (with [`php-mbstring`](https://secure.php.net/manual/en/book.mbstring.php) enabled)
 - [Composer](https://getcomposer.org/download/)
-- [Node.js](http://nodejs.org/) >= 8.0.0
-- [Yarn](https://yarnpkg.com/en/docs/install)
+- [Node.js](http://nodejs.org/) 16 (exact version in `.nvmrc`, use `nvm use`) and npm — the webpack 3 build does not run on Node 17+
+- Apple Silicon Macs: Rosetta 2 (`softwareupdate --install-rosetta --agree-to-license`) — the image optimizer packages ship x86_64 binaries only
+
+> **Known issue (dependency remediation in progress):** `npm run build:production` fails after a
+> clean `npm ci` with `ERR_REQUIRE_ESM` from `imagemin-mozjpeg`, because version 10 in the lockfile
+> is ESM-only. Until the build is migrated, install the previous version into `node_modules`
+> without saving it: `npm install --no-save imagemin-mozjpeg@7.0.0`. This reproduces the
+> committed `dist/` exactly.
 
 ## Theme installation
 
@@ -84,16 +90,16 @@ Edit `app/setup.php` to enable or disable theme features, setup navigation menus
 
 ## Theme development
 
-- Run `yarn` from the theme directory to install dependencies
+- Run `npm ci` from the theme directory to install dependencies
 - Update `resources/assets/config.json` settings:
   - `devUrl` should reflect your local development hostname
   - `publicPath` should reflect your WordPress folder structure (`/wp-content/themes/ihh` for non-[Bedrock](https://roots.io/bedrock/) installs)
 
 ### Build commands
 
-- `yarn start` — Compile assets when file changes are made, start Browsersync session
-- `yarn build` — Compile and optimize the files in your assets directory
-- `yarn build:production` — Compile assets for production
+- `npm start` — Compile assets when file changes are made, start Browsersync session
+- `npm run build` — Compile and optimize the files in your assets directory
+- `npm run build:production` — Compile assets for production
 
 ## Documentation
 
