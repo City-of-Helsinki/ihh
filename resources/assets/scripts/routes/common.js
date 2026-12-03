@@ -207,7 +207,7 @@ export default {
         function isValidUrl(url) {
             try {
                 new URL(url);
-            } catch (e) {
+            } catch {
                 return false;
             }
 

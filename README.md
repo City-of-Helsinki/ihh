@@ -24,7 +24,7 @@ Make sure all dependencies have been installed before moving on:
 - [WordPress](https://wordpress.org/) >= 4.7
 - [PHP](https://secure.php.net/manual/en/install.php) >= 7.1.3 (with [`php-mbstring`](https://secure.php.net/manual/en/book.mbstring.php) enabled)
 - [Composer](https://getcomposer.org/download/)
-- [Node.js](http://nodejs.org/) 20.19+ or 22.12+ (exact version in `.nvmrc`, use `nvm use`) and npm
+- [Node.js](http://nodejs.org/) 22.22+ or 24.15+ (exact version in `.nvmrc`, use `nvm use`) and npm
 
 ## Theme installation
 

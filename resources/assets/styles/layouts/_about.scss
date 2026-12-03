@@ -1,15 +1,15 @@
 .page-template-template-about {
   .content-block {
     @include media-breakpoint-down('sm') {
-      padding: 0 15px 30px 15px;
+      padding: 0 15px 30px;
     }
 
-    padding: 0 15px 60px 15px;
+    padding: 0 15px 60px;
   }
 }
 
 .about-services {
-  margin: 0 0 160px 0;
+  margin: 0 0 160px;
   padding: 60px 0;
 
   .row {
