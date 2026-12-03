@@ -1,4 +1,11 @@
 /* stylelint-disable */
+// Breakpoints for media queries. CSS custom properties (var(--breakpoint-*)) can not be
+// used in media query conditions, so the queries below never applied before 2026-12.
+// Same values as the --breakpoint-* properties in :root.
+$cmplz-breakpoint-s: 576px;
+$cmplz-breakpoint-m: 768px;
+$cmplz-breakpoint-l: 992px;
+
 :root {
   --breakpoint-xs: 320px;
   --breakpoint-s: 576px;
@@ -32,7 +39,7 @@ body #cc-window.cc-window {
   max-width: 100%;
   width: 100%;
 
-  @media only screen and (min-device-width: var(--breakpoint-l)) {
+  @media only screen and (min-width: $cmplz-breakpoint-l) {
     flex-direction: row;
     flex-wrap: wrap;
   }
@@ -57,7 +64,7 @@ body #cc-window.cc-window {
         margin-bottom: spacing(24px);
       }
 
-      @media only screen and (min-device-width: var(--breakpoint-l)) {
+      @media only screen and (min-width: $cmplz-breakpoint-l) {
         font-size: fontsize-body(l);
 
         &__title {
@@ -69,7 +76,7 @@ body #cc-window.cc-window {
 
   // Added via filter
   .cookie-categories-wrap {
-    @media only screen and (min-device-width: var(--breakpoint-l)) {
+    @media only screen and (min-width: $cmplz-breakpoint-l) {
       justify-content: right;
       flex-grow: 2;
       padding-right: spacing(32px);
@@ -83,7 +90,7 @@ body #cc-window.cc-window {
         color: var(--color-white) !important;
       }
 
-      @media only screen and (min-device-width: var(--breakpoint-l)) {
+      @media only screen and (min-width: $cmplz-breakpoint-l) {
         margin-bottom: 0;
 
         .cc-category {
@@ -102,7 +109,7 @@ body #cc-window.cc-window {
       width: 100%;
     }
 
-    @media only screen and (min-device-width: var(--breakpoint-s)) {
+    @media only screen and (min-width: $cmplz-breakpoint-s) {
       flex-direction: row;
 
       .cc-btn {
@@ -115,7 +122,7 @@ body #cc-window.cc-window {
       }
     }
 
-    @media only screen and (min-device-width: var(--breakpoint-l)) {
+    @media only screen and (min-width: $cmplz-breakpoint-l) {
       justify-content: right;
       width: auto;
     }
@@ -875,7 +882,7 @@ button.cmplz-manage-consent.cmplz-show {
         margin-bottom: spacing(s);
       }
 
-      @media only screen and (min-device-width: var(--breakpoint-m)) {
+      @media only screen and (min-width: $cmplz-breakpoint-m) {
         .name-header,
         .retention-header,
         .function-header {
@@ -938,7 +945,7 @@ body #cmplz-cookiebanner-container .cmplz-cookiebanner {
   width: 100%;
   border-style: none;
 
-  @media only screen and (min-device-width: var(--breakpoint-l)) {
+  @media only screen and (min-width: $cmplz-breakpoint-l) {
     flex-direction: row;
     flex-wrap: wrap;
   }
@@ -966,7 +973,7 @@ body #cmplz-cookiebanner-container .cmplz-cookiebanner {
         margin-bottom: spacing(24px);
       }
 
-      @media only screen and (min-device-width: var(--breakpoint-l)) {
+      @media only screen and (min-width: $cmplz-breakpoint-l) {
         font-size: fontsize-body(l);
 
         &__title {
@@ -977,7 +984,7 @@ body #cmplz-cookiebanner-container .cmplz-cookiebanner {
   }
   // Added via filter
   .cookie-categories-wrap {
-    @media only screen and (min-device-width: var(--breakpoint-l)) {
+    @media only screen and (min-width: $cmplz-breakpoint-l) {
       justify-content: right;
       flex-grow: 2;
       padding-right: spacing(32px);
@@ -991,7 +998,7 @@ body #cmplz-cookiebanner-container .cmplz-cookiebanner {
         color: var(--color-white) !important;
       }
 
-      @media only screen and (min-device-width: var(--breakpoint-l)) {
+      @media only screen and (min-width: $cmplz-breakpoint-l) {
         margin-bottom: 0;
 
         .cc-category {
@@ -1044,7 +1051,7 @@ body #cmplz-cookiebanner-container .cmplz-cookiebanner {
       width: 100%;
     }
 
-    @media only screen and (min-device-width: var(--breakpoint-s)) {
+    @media only screen and (min-width: $cmplz-breakpoint-s) {
       flex-direction: row;
 
       .cmplz-btn {
@@ -1057,7 +1064,7 @@ body #cmplz-cookiebanner-container .cmplz-cookiebanner {
       }
     }
 
-    @media only screen and (min-device-width: var(--breakpoint-l)) {
+    @media only screen and (min-width: $cmplz-breakpoint-l) {
       justify-content: right;
       width: auto;
     }
@@ -1847,7 +1854,7 @@ body .cc-revoke {
         margin-bottom: spacing(s);
       }
 
-      @media only screen and (min-device-width: var(--breakpoint-m)) {
+      @media only screen and (min-width: $cmplz-breakpoint-m) {
         .name-header,
         .retention-header,
         .function-header {

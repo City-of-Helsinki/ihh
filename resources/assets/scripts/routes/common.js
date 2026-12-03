@@ -1,3 +1,5 @@
+import $ from 'jquery';
+
 export default {
     init() {
         const ARROW_SVG_RIGHT =

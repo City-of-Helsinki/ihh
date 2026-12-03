@@ -232,10 +232,6 @@
 
 @media print {
     .page-template-template-checklist {
-        @page {
-            size: $print-page-size;
-        }
-
         padding: 0 2rem !important;
 
         main {

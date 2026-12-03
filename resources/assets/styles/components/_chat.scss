@@ -33,7 +33,7 @@ $user-message-color: #5ac8bd !default;
           height: 40px;
           display: inline-block;
           background: center center no-repeat
-            url("../images/chat/chat-logo.svg");
+            url("../../images/chat/chat-logo.svg");
           margin-right: 20px;
         }
       }
@@ -135,7 +135,7 @@ $user-message-color: #5ac8bd !default;
           content: "";
           width: 15px;
           height: 15px;
-          background: url("../images/chat/user-arrow.svg") center center
+          background: url("../../images/chat/user-arrow.svg") center center
             no-repeat;
           display: block;
           position: absolute;
@@ -168,7 +168,7 @@ $user-message-color: #5ac8bd !default;
           content: "";
           width: 15px;
           height: 15px;
-          background: url("../images/chat/system-arrow.svg") center center
+          background: url("../../images/chat/system-arrow.svg") center center
             no-repeat;
           display: block;
           position: absolute;
@@ -203,7 +203,7 @@ $user-message-color: #5ac8bd !default;
         width: 20px;
         height: 14px;
         display: block;
-        background: url("../images/chat/keyboard.svg");
+        background: url("../../images/chat/keyboard.svg");
         position: absolute;
         z-index: 1;
         top: 8px;
@@ -220,7 +220,7 @@ $user-message-color: #5ac8bd !default;
   position: fixed !important;
   right: 20px !important;
   bottom: 0 !important;
-  background: url("../images/chat/chat-header.svg") !important;
+  background: url("../../images/chat/chat-header.svg") !important;
 }
 
 .gcb-startChat:focus {
@@ -229,7 +229,7 @@ $user-message-color: #5ac8bd !default;
   position: fixed !important;
   right: 20px !important;
   bottom: 0 !important;
-  background: url("../images/chat/chat-header.svg") !important;
+  background: url("../../images/chat/chat-header.svg") !important;
 }
 
 @media only screen and (max-height: 300px) {
