@@ -6,19 +6,16 @@ $font-source-sans: "Source Sans Pro", sans-serif !default;
 $font-open-sans: "Open Sans", sans-serif !default;
 $font-nunito: "Nunito", sans-serif !default;
 $font-green: #015149;
-
 $kuvittaja-green: rgb(1, 160, 144) !default;
 $kuvittaja-darker-green: rgb(48, 129, 118) !default;
 $kuvittaja-green-light: rgb(162, 196, 189) !default;
-
 $kuvittaja-pink: rgb(247, 160, 145) !default;
 $kuvittaja-pink-light: rgb(240, 195, 184) !default;
-
 $kuvittaja-yellow: rgb(240, 232, 86) !default;
 $kuvittaja-yellow-light: rgb(247, 237, 152) !default;
-
 $black: #231f20 !default;
-//$black: crimson;
+
+// $black: crimson;
 $gray-900: $black !default;
 $gray-light: #f3f3f3;
 $primary-dark: $kuvittaja-green !default;
@@ -27,12 +24,10 @@ $color-mid-red: #f9bdb2 !default;
 $color-light-red: #fad0c9 !default;
 $color-mid-yellow: #f4ee84 !default;
 $color-light-yellow: #f7f3b7 !default;
-
 $bg-green: #83cac6;
 $bg-red: #f7a091;
 $bg-yellow: #f0e856;
 $bg-orange: #f8ca97;
-
 $theme-colors: (
   primary: $kuvittaja-green,
   warning: #eee93a,
@@ -41,18 +36,19 @@ $theme-colors: (
   //info:       $info,
   //danger:     $danger,,,
 );
-
 $primary: map_get($theme-colors, "primary");
-//$secondary: $gray-600 !default;
-//$success: $green !default;
-//$info: $cyan !default;
+
+// $secondary: $gray-600 !default;
+// $success: $green !default;
+// $info: $cyan !default;
 $warning: map_get($theme-colors, "warning");
-//$danger: $red !default;
-//$light: $gray-100 !default;
-//$dark: $gray-800 !default;
+
+// $danger: $red !default;
+// $light: $gray-100 !default;
+// $dark: $gray-800 !default;
 $yellow: map_get($theme-colors, "warning");
 
-//$font-family-sans-serif: $font-roboto !default;
+// $font-family-sans-serif: $font-roboto !default;
 $font-family-sans-serif: $font-source-sans !default;
 
 /** Bootstrap navbar fix (https://git.io/fADqW) */
@@ -75,9 +71,9 @@ $enable-validation-icons: true !default;
 $enable-deprecation-messages: true !default;
 $alert-border-radius: 0 !default;
 
-//$container-max-widths: (
+// $container-max-widths: (
 //  sm: 540px,
 //  md: 720px,
 //  lg: 960px,
 //  xl: 1440px
-//) !default;
+// ) !default;
