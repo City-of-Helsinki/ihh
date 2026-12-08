@@ -2,10 +2,16 @@
 
 namespace App;
 
-use Roots\Sage\Container;
-use Roots\Sage\Assets\JsonManifest;
-use Roots\Sage\Template\Blade;
-use Roots\Sage\Template\BladeProvider;
+use App\Sage\Container;
+use App\Sage\Assets\JsonManifest;
+use App\Sage\Template\Blade;
+use App\Sage\Template\BladeProvider;
+
+/**
+ * Views call App::method() (e.g. App::title()). soberwp/controller used to create this
+ * global alias; it is kept so the Blade templates stay unchanged.
+ */
+class_alias(Controllers\App::class, 'App');
 
 /**
  * Theme assets

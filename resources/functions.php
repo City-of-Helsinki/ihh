@@ -4,8 +4,8 @@
  * Do not edit anything in this file unless you know what you're doing
  */
 
-use Roots\Sage\Config;
-use Roots\Sage\Container;
+use App\Sage\Config;
+use App\Sage\Container;
 
 /**
  * Helper function for prettying up errors
@@ -24,9 +24,9 @@ $ihh_error = function ($mesihh, $subtitle = '', $title = '') {
 /**
  * Ensure compatible version of PHP is used
  */
-if (version_compare('7.1', phpversion(), '>=')) {
+if (version_compare(phpversion(), '8.3', '<')) {
     $ihh_error(
-        __('You must be using PHP 7.1 or greater.', 'ihh'),
+        __('You must be using PHP 8.3 or greater.', 'ihh'),
         __('Invalid PHP version', 'ihh'),
     );
 }
@@ -50,7 +50,7 @@ add_action('wp_enqueue_scripts', 'add_theme_scripts');
 /**
  * Ensure dependencies are loaded
  */
-if (!class_exists('Roots\\Sage\\Container')) {
+if (!class_exists('App\\Sage\\Container')) {
     if (!file_exists($composer = __DIR__ . '/../vendor/autoload.php')) {
         $ihh_error(
             __('You must run <code>composer install</code> from the Sage directory.', 'ihh'),
