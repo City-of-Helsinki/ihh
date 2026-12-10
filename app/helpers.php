@@ -2,7 +2,7 @@
 
 namespace App;
 
-use Roots\Sage\Container;
+use App\Sage\Container;
 
 /**
  * Get the ihh container.
@@ -13,7 +13,7 @@ use Roots\Sage\Container;
  *
  * @return Container|mixed
  */
-function sage($abstract = null, $parameters = [], Container $container = null)
+function sage($abstract = null, $parameters = [], ?Container $container = null)
 {
     $container = $container ?: Container::getInstance();
     if (!$abstract) {
@@ -33,7 +33,7 @@ function sage($abstract = null, $parameters = [], Container $container = null)
  * @param array|string $key
  * @param mixed        $default
  *
- * @return mixed|\Roots\Sage\Config
+ * @return mixed|\App\Sage\Config
  * @copyright Taylor Otwell
  * @link      https://github.com/laravel/framework/blob/c0970285/src/Illuminate/Foundation/helpers.php#L254-L265
  */
