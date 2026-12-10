@@ -19,7 +19,7 @@ namespace App;
  * NavWalker example output:
  *   <li class="nav-item menu-item menu-home"><a class="nav-link" href="/">Home</a></li>
  *
- * @package Roots\Sage\Nav
+ * @package App\Sage\Nav
  */
 class NavWalker extends \Walker_Nav_Menu {
 
