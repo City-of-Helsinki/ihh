@@ -1,14 +1,14 @@
 .contact-info-box {
   @include media-breakpoint-down('md') {
     padding: 30px;
-    margin: 0 0 15px 0;
+    margin: 0 0 15px;
   }
 
   display: flex;
   align-items: center;
   padding: 60px;
   background: #f3f3f3;
-  margin: 0 0 30px 0;
+  margin: 0 0 30px;
 
   img {
     @include media-breakpoint-down('sm') {
@@ -29,7 +29,7 @@
     font-family: $font-roboto;
     font-size: 24px;
     font-weight: bold;
-    margin: 0 0 20px 0;
+    margin: 0 0 20px;
   }
 
   p {
@@ -63,7 +63,8 @@
     @include make-col(6);
 
     position: relative;
-    //padding-bottom: 50%;
+
+    // padding-bottom: 50%;
 
     img {
       @include media-breakpoint-down('sm') {

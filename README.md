@@ -10,8 +10,7 @@ Sage is a WordPress starter theme with a modern development workflow.
 
 - Sass for stylesheets
 - Modern JavaScript
-- [Webpack](https://webpack.github.io/) for compiling assets, optimizing images, and concatenating and minifying files
-- [Browsersync](http://www.browsersync.io/) for synchronized browser testing
+- [Vite](https://vite.dev/) for compiling and minifying assets (config in `vite.config.mjs`)
 - [Blade](https://laravel.com/docs/5.6/blade) as a templating engine
 - [Controller](https://github.com/soberwp/controller) for passing data to Blade templates
 - CSS framework (optional): [Bootstrap 4](https://getbootstrap.com/), [Bulma](https://bulma.io/), [Foundation](https://foundation.zurb.com/), [Tachyons](http://tachyons.io/), [Tailwind](https://tailwindcss.com/)
@@ -25,8 +24,7 @@ Make sure all dependencies have been installed before moving on:
 - [WordPress](https://wordpress.org/) >= 4.7
 - [PHP](https://secure.php.net/manual/en/install.php) >= 7.1.3 (with [`php-mbstring`](https://secure.php.net/manual/en/book.mbstring.php) enabled)
 - [Composer](https://getcomposer.org/download/)
-- [Node.js](http://nodejs.org/) >= 8.0.0
-- [Yarn](https://yarnpkg.com/en/docs/install)
+- [Node.js](http://nodejs.org/) 22.22+ or 24.15+ (exact version in `.nvmrc`, use `nvm use`) and npm
 
 ## Theme installation
 
@@ -62,8 +60,6 @@ themes/your-theme-name/   # → Root of your Sage based theme
 ├── package.json          # → Node.js dependencies and scripts
 ├── resources/            # → Theme assets and templates
 │   ├── assets/           # → Front-end assets
-│   │   ├── config.json   # → Settings for compiled assets
-│   │   ├── build/        # → Webpack and ESLint config
 │   │   ├── fonts/        # → Theme fonts
 │   │   ├── images/       # → Theme images
 │   │   ├── scripts/      # → Theme JS
@@ -84,16 +80,22 @@ Edit `app/setup.php` to enable or disable theme features, setup navigation menus
 
 ## Theme development
 
-- Run `yarn` from the theme directory to install dependencies
-- Update `resources/assets/config.json` settings:
-  - `devUrl` should reflect your local development hostname
-  - `publicPath` should reflect your WordPress folder structure (`/wp-content/themes/ihh` for non-[Bedrock](https://roots.io/bedrock/) installs)
+- Run `npm ci` from the theme directory to install dependencies
+- Built assets are committed in `dist/` (the deployment does not run a Node build): run
+  `npm run build` and commit `dist/` together with the source changes
+- The public path of the built assets is set by `base` in `vite.config.mjs`
+  (`/wp-content/themes/ihh/dist/`)
+- Target browsers: Vite's default (baseline widely available — current browsers, no IE / legacy
+  Android)
 
 ### Build commands
 
-- `yarn start` — Compile assets when file changes are made, start Browsersync session
-- `yarn build` — Compile and optimize the files in your assets directory
-- `yarn build:production` — Compile assets for production
+- `npm start` — Rebuild into `dist/` whenever a file changes (reload the browser yourself)
+- `npm run build` — Production build into `dist/` (also available as `npm run build:production`)
+
+The build writes `dist/assets.json` in Sage's manifest format, so `asset_path()` / `@asset()`
+work unchanged. Scripts are built as classic (IIFE) scripts, one build per entry, and use
+WordPress's own jQuery (`resources/assets/scripts/util/wp-jquery.cjs`).
 
 ## Documentation
 

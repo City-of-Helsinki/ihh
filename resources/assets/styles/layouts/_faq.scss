@@ -1,10 +1,10 @@
 .page-template-template-faq {
     .content-block {
         @include media-breakpoint-down('sm') {
-            padding: 0 15px 30px 15px;
+            padding: 0 15px 30px;
         }
 
-        padding: 0 15px 60px 15px;
+        padding: 0 15px 60px;
     }
 }
 
@@ -37,7 +37,8 @@
             color: #000;
             font-size: 18px;
             line-height: 1.25 !important;
-            //font-family: $font-open-sans;
+
+            // font-family: $font-open-sans;
             font-family: $font-source-sans;
             font-weight: 700;
             width: 100%;
@@ -116,7 +117,7 @@
         img {
             display: block;
             max-width: 75%;
-            margin: 20px auto 20px auto;
+            margin: 20px auto;
         }
     }
 
@@ -187,7 +188,7 @@
         }
 
         .question-answer {
-            padding: 0 24px 44px 24px;
+            padding: 0 24px 44px;
             border-left: none !important;
 
             .faq-answer-close-button {
@@ -232,10 +233,6 @@
 
 @media print {
     .page-template-template-checklist {
-        @page {
-            size: $print-page-size;
-        }
-
         padding: 0 2rem !important;
 
         main {

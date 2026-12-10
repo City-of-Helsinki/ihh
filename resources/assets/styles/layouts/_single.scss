@@ -32,21 +32,21 @@
 
     h1 {
         @include media-breakpoint-down('sm') {
-            margin: 0 0 25px 0;
+            margin: 0 0 25px;
             font-size: 26px;
         }
 
-        margin: 0 0 40px 0;
+        margin: 0 0 40px;
         font-size: 32px;
     }
 }
 
 .event-meta {
     @include media-breakpoint-down('sm') {
-        margin: 0 0 20px 0;
+        margin: 0 0 20px;
     }
 
-    margin: 0 0 40px 0;
+    margin: 0 0 40px;
 
     p {
         @include media-breakpoint-down('sm') {
@@ -72,24 +72,24 @@
 
 .article-image {
     @include media-breakpoint-down('sm') {
-        margin: 0 0 30px 0;
+        margin: 0 0 30px;
     }
 
-    margin: 0 0 65px 0;
+    margin: 0 0 65px;
 }
 
 .article-body {
     @include media-breakpoint-down('sm') {
-        margin: 0 0 20px 0;
+        margin: 0 0 20px;
     }
 
-    margin: 0 0 40px 0;
+    margin: 0 0 40px;
 }
 
 .event-url {
     @include media-breakpoint-down('sm') {
         width: 100%;
-        margin: 15px 0 0 0;
+        margin: 15px 0 0;
     }
 
     @extend .btn;
@@ -100,7 +100,7 @@
     text-transform: uppercase;
     border: none;
     padding: 8px 30px;
-    margin: 25px 0 0 0;
+    margin: 25px 0 0;
 }
 
 .article-body + .article-meta {
@@ -109,7 +109,7 @@
 
 .article-meta {
     @include media-breakpoint-down('sm') {
-        margin: 40px 0 0 0;
+        margin: 40px 0 0;
     }
 
     list-style-type: none;
@@ -131,7 +131,8 @@
             color: #fff;
             text-transform: uppercase;
             background: $primary-dark;
-            //font-family: $font-open-sans;
+
+            // font-family: $font-open-sans;
             font-family: $font-source-sans;
             font-weight: 500;
             font-size: 17px;
