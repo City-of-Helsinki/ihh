@@ -22,6 +22,8 @@ ARG WP_PLUGIN_VERSION_INSERT_HEADERS_AND_FOOTERS=""
 ARG WP_PLUGIN_VERSION_DUPLICATE_POST=""
 ARG WP_PLUGIN_VERSION_WORDPRESS_SEO=""
 ARG WP_PLUGIN_VERSION_BEDROCK_AUTOLOADER=""
+ARG WP_PLUGIN_VERSION_WP_SECURITY_AUDIT_LOG=""
+ARG WP_PLUGIN_VERSION_WP_SENTRY_INTEGRATION=""
 
 # build volume auth
 RUN mkdir -p /opt/app-root/src/.config/composer && \
@@ -49,4 +51,6 @@ RUN composer config repositories.nuortenhelsinki vcs https://github.com/City-of-
     composer require wpackagist-plugin/duplicate-post:${WP_PLUGIN_VERSION_DUPLICATE_POST} && \
     composer require wpackagist-plugin/wordpress-seo:${WP_PLUGIN_VERSION_WORDPRESS_SEO} && \
     composer require roots/bedrock-autoloader:${WP_PLUGIN_VERSION_BEDROCK_AUTOLOADER} && \
+    composer require wpackagist-plugin/wp-security-audit-log:${WP_PLUGIN_VERSION_WP_SECURITY_AUDIT_LOG} && \
+    composer require wpackagist-plugin/wp-sentry-integration:${WP_PLUGIN_VERSION_WP_SENTRY_INTEGRATION} && \
     rm -f /opt/app-root/src/.config/composer/auth.json
